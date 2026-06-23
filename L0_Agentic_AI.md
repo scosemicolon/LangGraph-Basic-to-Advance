@@ -29,46 +29,46 @@
 
 ### How Agentic AI can Solve these
 - has tools so it can perform action also
-- now it is proactivate
+- now it is proactive
 - can use intelliently tools 
 - have contextual memory
 - Is adpative
 - A subset of GenAI
 
 ## Agentic AI
-Example : a autonomus agent to hire a person in tech
+Example : an autonomous agent to hire a person in tech
 
-### Key Characterstic
+### Key Characteristic
 1) autonomous
-- ability to make decison and make action without needed, step t step human instruction.
-- it is proactivate
-- autonomy in mutlifacts
+- ability to make decisions and make action without needed, step-by-step human instruction.
+- it is proactive
+- autonomy in multifaceted ways
 a) Execution
 b) Decision making
 c) Tool Usages
 
 #### Autonomy can be controlled by
 - permission : limit what tools or action the agent can perform .
-- Human in Loop: Insert checkpoint for human apprvals
-- override control: Allow users tp stop, pause or change behaviours
-- Guardrails/Policies : define hard rules and ethical boundries 
+- Human in Loop: Insert checkpoint for human approvals
+- override control: Allow users to stop, pause or change behaviours
+- Guardrails/Policies : define hard rules and ethical boundaries 
 
 2) Goal oriented
-- ai operate with persistent objectivte
+- ai operate with persistent objective
 - acts as compass for autonomy
 - goals comes with constraints
-- Goals are store in core memory
-- Goals can be alterted
+- Goals are stored in core memory
+- Goals can be altered
 
 3) Planning
 - agent ability to breakdown high level goals into structure sequence of action or subgoals
 
 #### step 1 :
-- generate mutiple candidate planss
+- generate multiple candidate plans
 #### step 2 :
 - Evaluate each plan
-    - efficinecy
-    - Tools avaolibity
+    - efficiency
+    - Tools availability
     - Cost
     - Risk
     - Alignment
@@ -78,35 +78,35 @@ c) Tool Usages
     - A pre- programmed policy
 
 4) Reasoning
-- cognitivte ability for info interpration, draw conclusion and make decison, whole in planning and execution
+- cognitive ability for info interpretation, draw conclusion and make decisions, whole in planning and execution
 
 #### Reasoning in Planning
-- Goal decompostion
-- Tool selction
-- Resouce estimation: Estimation of time, dependices, risl
+- Goal decomposition
+- Tool selection
+- Resource estimation: Estimation of time, dependencies, risk
 
 #### Reasoning in Execution
 - DM making
 - HITL handling: when to pause when to aks for help
-- Error Handling: to handle failute
+- Error Handling: to handle failure
 
 5) Adaptability
-- ability to modify the plans, stratiges and action in responce to unexpected condition
+- ability to modify the plans, strategies and action in response to unexpected condition
 - like in:
     - Failure(in APIs)
     - External feedback(Less no of application)
-    - chnaging in Goals
+    - changing in Goals
 
-6) COntext Awareness
-- ability to understand, retain and use rrlevant info about task, past interation, user choice, and env
+6) Context Awareness
+- ability to understand, retain and use relevant info about task, past interaction, user choice, and env
 
 - Type of Context
     - Original Goal
     - Progress till Now
     - Env till Now
-    - Tool responce
-    - USer spcific prefrences
-    - Policy and GuadeRails
+    - Tool response
+    - User specific preferences
+    - Policy and Guardrails
 
 - Have both short term and long term memory
 
@@ -115,16 +115,16 @@ c) Tool Usages
 
 1) Brains
 - normally llm
-- do planning, reasoning, tool secltion, communication
+- do planning, reasoning, tool selection, communication
 
 2) Orchestrator
-- framework like Langgraogh
-- task sequncing
+- framework like LangGraph
+- task sequencing
 - retry logic
 - like manager
 
 3) Tools
-- exnternal action
+- external action
 - also Knowledge Base
 
 4) Memory
@@ -133,5 +133,5 @@ c) Tool Usages
 
 5) supervisor
 - Approval Request (HITL)
-- Guaderails Enforcement
-- Edge Case Excaltion: alert humans when conflict happens 
+- Guardrails Enforcement
+- Edge Case Escalation: alert humans when conflict happens 
